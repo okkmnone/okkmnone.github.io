@@ -7,6 +7,9 @@ const DATA = [
   "006--sep-30-2026--comparing-software-build-sizes--qwen3.8-max-0902.html",
   "007--nov-04-2026--the-editor-report--pulse-alpha--max.html",
   "008--nov-12-2026--rust-1.100.0--grok-4.7--xhigh.html",
+  "009--nov-17-2026--orbital-lab-solar-system-simulator--gpt-6.2-astra--max.html",
+  "010--nov-17-2026--orrery-solar-system-atlas--gpt-6.2-sol--max.html",
+  "011--nov-17-2026--astralis-interactive-galaxy-atlas--gpt-6.2-astra--max.html",
 ];
 
 const EPIGRAPHS = [
