@@ -11,6 +11,7 @@ const DATA = [
   "010--nov-17-2026--orrery-solar-system-atlas--gpt-6.2-sol--max.html",
   "011--nov-17-2026--astralis-interactive-galaxy-atlas--gpt-6.2-astra--max.html",
   "012--nov-18-2026--vs-code-and-zed-historical-volume-study--gemini-4-carbon--high.html",
+  "013--dec-17-2026--from-assembly-to-formal-verification-gemini-4-hydrogen--medium.html",
 ];
 
 const EPIGRAPHS = [
