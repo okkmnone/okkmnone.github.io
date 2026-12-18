@@ -22,16 +22,12 @@ jobs:
           target: wasm32-unknown-unknown
           override: true
 
-      - name: Build
-        run: cargo build --release --target wasm32-unknown-unknown
-        env:
-          RUSTFLAGS: -C link-arg=--allow-undefined
+      - name: Setup just
+        uses: extractions/setup-just@v4
 
-      - name: Prepare Deployment Directory
+      - name: Build
         run: |
-          mkdir ./dist
-          cp ./target/wasm32-unknown-unknown/release/homepage.wasm ./dist/
-          cp index.html vendor/mq_js_bundle.js ./dist/
+          just dist
 
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v3
