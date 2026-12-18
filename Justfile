@@ -12,6 +12,9 @@ dist: wasm
     mkdir -p ./dist
     cp -fv index.html vendor/mq_js_bundle.js target/wasm32-unknown-unknown/release/homepage.wasm ./dist
 
+fmt:
+    cargo fmt
+
 lint:
     cargo clippy --all-targets
 
@@ -21,5 +24,5 @@ serve: dist
 test:
     cargo test
 
-wasm:
+wasm: fmt
     cargo build --release --target wasm32-unknown-unknown
