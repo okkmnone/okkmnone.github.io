@@ -10,7 +10,8 @@ clean:
 dist: wasm
     rm -fr ./dist
     mkdir -p ./dist
-    cp -fv index.html vendor/mq_js_bundle.js target/wasm32-unknown-unknown/release/homepage.wasm ./dist
+    cp -fv index.html target/wasm32-unknown-unknown/release/homepage.wasm vendor/mq_js_bundle.js ./dist
+    cp -r pages ./dist
 
 fmt:
     cargo fmt
