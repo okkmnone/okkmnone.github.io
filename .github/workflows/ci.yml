@@ -1,8 +1,7 @@
 name: Build and Deploy
 on:
   push:
-    branches:
-      - master
+    branches: [$default-branch]
 
 permissions:
   contents: read
