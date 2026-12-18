@@ -8,9 +8,9 @@ clean:
     cargo clean
 
 dist: wasm
-    rm -fr dist
-    mkdir -p dist
-    cp index.html vendor/mq_js_bundle.js target/wasm32-unknown-unknown/release/homepage.wasm dist/
+    rm -fr ./dist
+    mkdir -p ./dist
+    cp -fv index.html vendor/mq_js_bundle.js target/wasm32-unknown-unknown/release/homepage.wasm ./dist
 
 lint:
     cargo clippy --all-targets
