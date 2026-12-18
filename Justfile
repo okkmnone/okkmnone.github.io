@@ -15,11 +15,11 @@ dist: wasm
 lint:
     cargo clippy --all-targets
 
-wasm:
-    cargo build --release --target wasm32-unknown-unknown
-
 serve: dist
     python3 -m http.server 3000 --bind 0.0.0.0 --directory dist
 
 test:
     cargo test
+
+wasm:
+    cargo build --release --target wasm32-unknown-unknown
