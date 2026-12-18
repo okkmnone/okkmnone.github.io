@@ -29,10 +29,9 @@ jobs:
 
       - name: Prepare Deployment Directory
         run: |
-          mkdir -p ./dist/assets
-          cp ./target/wasm32-unknown-unknown/release/xp-macroquad.wasm ./dist/
-          cp index.html mq_js_bundle.js ./dist/
-          cp -r assets/ ./dist/
+          mkdir ./dist
+          cp ./target/wasm32-unknown-unknown/release/homepage.wasm ./dist/
+          cp index.html vendor/mq_js_bundle.js ./dist/
 
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v3
