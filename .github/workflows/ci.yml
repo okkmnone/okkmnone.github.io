@@ -27,6 +27,7 @@ jobs:
 
       - name: Build artifact
         run: |
+          just bootstrap
           just dist
 
       - name: Deploy

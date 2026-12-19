@@ -3,6 +3,9 @@ set shell := ["bash", "-euc"]
 _default:
     @just --list
 
+bootstrap:
+    rustup component add rustfmt
+
 clean:
     rm -fr dist
     cargo clean
